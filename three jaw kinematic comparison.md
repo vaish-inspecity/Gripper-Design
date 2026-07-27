@@ -190,27 +190,6 @@ That is the defensible form of the argument, and it is considerably weaker than 
 
 ---
 
-## 5. Singularities
-
-### 5.1 Config 1
-
-Four distinct singularity sets, all of which must be excluded across the full commanded stroke **simultaneously**:
-
-| Set | Condition | Effect |
-|---|---|---|
-| Strut dead point | `û ⊥ t̂` (strut collinear with crank) | `dθ₂/ds → ∞`; jaw runs away for a finite screw increment |
-| Strut drive loss | `û ⊥ ẑ` (strut normal to hub travel) | `dθ₂/ds → 0`; hub motion produces no crank rotation |
-| Four-bar toggle | `\sin(θ₃−θ₄) → 0`, i.e. transmission angle μ → 0 or π | `dθ₃/dθ₂` unbounded; branch ambiguity |
-| Coupler cusp | `∂P/∂θ₂ = 0`, jaw tip at the instantaneous centre | jaw tip velocity vanishes |
-
-This is a materially harder synthesis problem than a rocker-output four-bar, and it is where the current placeholder link set already fails: `r1 = 30, r2 = 52, r3 = 30, r4 = 52 mm` gives `s + l = p + q` exactly, a change-point parallelogram whose commanded stroke passes directly through a toggle at `θ₂ = 0`.
-
-### 5.2 Config 2
-
-**None.** `J₂ = \tan α_w` is constant and non-zero for all `α_w ∈ (0°, 90°)`. There is no configuration in which the jaws stop responding to the input.
-
----
-
 ## 6. Jaw path and orientation
 
 ### 6.1 Config 1
